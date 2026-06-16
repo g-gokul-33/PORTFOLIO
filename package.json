@@ -1,0 +1,11 @@
+{
+  "name": "gokul-portfolio",
+  "version": "1.0.0",
+  "description": "Premium personal portfolio for Gokul G",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000",
+    "start": "npx -y http-server -p 3000"
+  },
+  "dependencies": {}
+}
